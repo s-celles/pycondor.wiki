@@ -4,9 +4,7 @@
 
 * use pyproj https://github.com/jswhit/pyproj or gdal http://trac.osgeo.org/gdal/wiki/GdalOgrInPython
 to calculate Lat, Lon from Condor Landscape resume file (without DLL)
-compare with (Lat, Lon) of XYToLat(PosX, PosY), XYToLon(PosX, PosY)
-from pyproj import Proj
-
+compare with (Lat, Lon) of NaviCon.XYToLat(PosX, PosY), NaviCon.XYToLon(PosX, PosY)
 
 * output to Google Maps (using Google Maps API)
     (using Jinja2 template)
