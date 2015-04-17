@@ -11,6 +11,10 @@ from pyproj import Proj
 * output to Google Maps (using Google Maps API)
     (using Jinja2 template)
 
+* Google Earth: add turn point number
+
+* Google Earth: change line width and color
+
 * Google Earth: create a virtual Google Earth tour of task
 
 * Google Earth: fix line (which can be inside ground)
