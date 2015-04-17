@@ -1,15 +1,24 @@
 ToDo list
 
-
-output XCSoar 6 file
-http://git.xcsoar.org/cgit/max/xcsoar.git/tree/src/Task
-either using a Jinja2 template
-or using aerofiles library http://aerofiles.readthedocs.org/ https://github.com/Turbo87/aerofiles/
-
-output to Google Maps (using Google Maps API)
-
-generate a YAML file with .trn settings (XMax, YMax) and (Lat, Lon) of 4 points for all installed sceneries.
+XCSoar: manage angle for each kind of turn points / sectors
 
 use pyproj https://github.com/jswhit/pyproj or gdal http://trac.osgeo.org/gdal/wiki/GdalOgrInPython
-to calculate Lat, Lon from YAML file (without DLL)
+to calculate Lat, Lon from Condor Landscape resume file (without DLL)
 compare with (Lat, Lon) of XYToLat(PosX, PosY), XYToLon(PosX, PosY)
+from pyproj import Proj
+
+
+output to Google Maps (using Google Maps API)
+    (using Jinja2 template)
+
+Google Earth: create a virtual Google Earth tour of task
+Google Earth: fix line (which can be inside ground)
+
+
+Done
+output XCSoar 6 file
+    http://git.xcsoar.org/cgit/max/xcsoar.git/tree/src/Task
+    using aerofiles library http://aerofiles.readthedocs.org/ https://github.com/Turbo87/aerofiles/
+output to Google Earth (kml) using pyKML
+generate a Condor Landscapes resume JSON file with .trn settings (XMax, YMax) and (Lat, Lon) of 4 corners points for all installed sceneries.
+    see condor2data
