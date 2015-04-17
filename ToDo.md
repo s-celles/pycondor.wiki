@@ -9,7 +9,7 @@ compare with (Lat, Lon) of NaviCon.XYToLat(PosX, PosY), NaviCon.XYToLon(PosX, Po
 * output to Google Maps (using Google Maps API)
     (using Jinja2 template)
 
-* Google Earth: add turn point number
+* Google Earth: add turn point number and name (annotate)
 
 * Google Earth: change line width and color
 
