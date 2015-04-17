@@ -15,6 +15,7 @@ from pyproj import Proj
 
 * Google Earth: fix line (which can be inside ground)
 
+* Skylines integration https://github.com/skylines-project/skylines
 
 # Done
 * output XCSoar 6 file
