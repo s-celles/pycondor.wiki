@@ -3,6 +3,7 @@
 * XCSoar: manage angle for each kind of turn points / sectors
   * see https://github.com/mpusz/Condor2Nav
   * see `condor2nav::CTargetXCSoar6::TaskDump` in `targetXCSoar6.cpp`
+  * see `condor2nav::CTargetXCSoarCommon::TaskProcess` in `targetXCSoarCommon.cpp`
   * see `Deg2Rad`, `Rad2Deg` in `tools.cpp` -> `math.degrees(x)` and `math.radians(x)`
   * see `condor2nav::CTargetXCSoarCommon::WaypointBearing` in `targetXCSoarCommon.cpp`
 
