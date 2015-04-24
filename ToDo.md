@@ -2,15 +2,15 @@
 
 * XCSoar: manage angle for each kind of turn points / sectors
   * see https://github.com/mpusz/Condor2Nav
-  * see condor2nav::CTargetXCSoar6::TaskDump in targetXCSoar6.cpp
-  * see Deg2Rad, Rad2Deg in tools.cpp
-  * see condor2nav::CTargetXCSoarCommon::WaypointBearing in targetXCSoarCommon.cpp
+  * see `condor2nav::CTargetXCSoar6::TaskDump` in `targetXCSoar6.cpp`
+  * see `Deg2Rad`, `Rad2Deg` in `tools.cpp` -> `math.degrees(x)` and `math.radians(x)`
+  * see `condor2nav::CTargetXCSoarCommon::WaypointBearing` in `targetXCSoarCommon.cpp`
 
 * use pyproj https://github.com/jswhit/pyproj or gdal http://trac.osgeo.org/gdal/wiki/GdalOgrInPython
 to calculate Lat, Lon from Condor Landscape resume file (without DLL)
-compare with (Lat, Lon) of NaviCon.XYToLat(PosX, PosY), NaviCon.XYToLon(PosX, PosY)
+compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX, PosY)`
 
-* NaviCon should be an object which inherits WinDLL and 2 others methods should be written: GetMaxXY (which returns a tuple (GetMaxX(), GetMaxY()) ) and XYToLatLon (which returns a tuple (XYToLat(x, y), XYToLon(x, y)) )
+* NaviCon should be an object which inherits WinDLL and 2 others methods should be written: `GetMaxXY` (which returns a tuple `(GetMaxX(), GetMaxY())` ) and `XYToLatLon` (which returns a tuple `(XYToLat(x, y), XYToLon(x, y))` )
 
 * output to Google Maps (using Google Maps API)
     (using Jinja2 template)
@@ -30,5 +30,5 @@ compare with (Lat, Lon) of NaviCon.XYToLat(PosX, PosY), NaviCon.XYToLon(PosX, Po
     http://git.xcsoar.org/cgit/max/xcsoar.git/tree/src/Task
     using aerofiles library http://aerofiles.readthedocs.org/ https://github.com/Turbo87/aerofiles/
 * output to Google Earth (kml) using pyKML
-* generate a Condor Landscapes resume JSON file with .trn settings (XMax, YMax) and (Lat, Lon) of 4 corners points for all installed sceneries.
+* generate a Condor Landscapes resume JSON file with `.trn` settings (XMax, YMax) and (Lat, Lon) of 4 corners points for all installed sceneries.
     see condor2data
