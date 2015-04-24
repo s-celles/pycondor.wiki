@@ -1,6 +1,10 @@
 # ToDo list
 
 * XCSoar: manage angle for each kind of turn points / sectors
+  * see https://github.com/mpusz/Condor2Nav
+  * see condor2nav::CTargetXCSoar6::TaskDump in targetXCSoar6.cpp
+  * see Deg2Rad, Rad2Deg in tools.cpp
+  * see condor2nav::CTargetXCSoarCommon::WaypointBearing in targetXCSoarCommon.cpp
 
 * use pyproj https://github.com/jswhit/pyproj or gdal http://trac.osgeo.org/gdal/wiki/GdalOgrInPython
 to calculate Lat, Lon from Condor Landscape resume file (without DLL)
