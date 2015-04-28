@@ -11,10 +11,9 @@
 to calculate Lat, Lon from Condor Landscape resume file (without DLL)
 compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX, PosY)`
 
-* NaviCon should be an object which inherits WinDLL and 2 others methods should be written: `GetMaxXY` (which returns a tuple `(GetMaxX(), GetMaxY())` ) and `XYToLatLon` (which returns a tuple `(XYToLat(x, y), XYToLon(x, y))` )
+  * see http://gis.stackexchange.com/questions/143104/reverse-parameters-of-a-projection-map
 
-* output to Google Maps (using Google Maps API)
-    (using Jinja2 template)
+* NaviCon should be an object which inherits WinDLL and 2 others methods should be written: `GetMaxXY` (which returns a tuple `(GetMaxX(), GetMaxY())` ) and `XYToLatLon` (which returns a tuple `(XYToLat(x, y), XYToLon(x, y))` )
 
 * Google Earth: add turn point number and name (annotate)
 
@@ -27,6 +26,8 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 * Skylines integration https://github.com/skylines-project/skylines
 
 # Done
+* output to Google Maps (using Google Maps API)
+    (using Jinja2 template)
 * output XCSoar 6 file
     http://git.xcsoar.org/cgit/max/xcsoar.git/tree/src/Task
     using aerofiles library http://aerofiles.readthedocs.org/ https://github.com/Turbo87/aerofiles/
