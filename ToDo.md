@@ -1,5 +1,9 @@
 # ToDo list
 
+* Add unit tests (nose) and continuous integration (Travis)
+
+* Create a pip package
+
 * XCSoar: manage angle for each kind of turn points / sectors
   * see https://github.com/mpusz/Condor2Nav
   * see `condor2nav::CTargetXCSoar6::TaskDump` in `targetXCSoar6.cpp`
