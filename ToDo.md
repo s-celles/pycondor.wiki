@@ -29,6 +29,13 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 
 * Skylines integration https://github.com/skylines-project/skylines
 
+* Fix .fpl parsing for some files
+  * Multilines (add indent) Description/Text
+  * Useless character before [Section]
+
+* Fix output UnicodeDecodeError (.tsk, .xls)
+  * UnicodeDecodeError: 'ascii' codec can't decode byte 0xe9 in position 19: ordinal not in range(128)
+
 # Done
 * output to Google Maps (using Google Maps API)
     (using Jinja2 template)
@@ -38,3 +45,4 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 * output to Google Earth (kml) using pyKML
 * generate a Condor Landscapes resume JSON file with `.trn` settings (XMax, YMax) and (Lat, Lon) of 4 corners points for all installed sceneries.
     see condor2data
+* convert several tasks files (using glob and wildcard *.fpl)
