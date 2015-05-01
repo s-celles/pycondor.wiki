@@ -46,3 +46,7 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 * generate a Condor Landscapes resume JSON file with `.trn` settings (XMax, YMax) and (Lat, Lon) of 4 corners points for all installed sceneries.
     see condor2data
 * convert several tasks files (using glob and wildcard *.fpl)
+
+# Condor technical playground
+* Display a flight track file .ftr inside Google Earth
+  * need to know / reverse eng file format
