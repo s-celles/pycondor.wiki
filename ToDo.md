@@ -50,3 +50,5 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 # Condor technical playground
 * Display a flight track file .ftr inside Google Earth
   * need to know / reverse eng file format
+* Display NMEA message
+  * see usage of VSPE (Virtual Serial Ports Emulator) https://www.youtube.com/watch?v=YfGrp_Eq78o
