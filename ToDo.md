@@ -75,6 +75,7 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 
 * A task sample as Pandas DataFrame
 
+    ```
     import pandas as pd
     df_task = pd.DataFrame({
         "Airport": [1, 0, 0, 0, 0, 1],
@@ -83,3 +84,4 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
         "Lon": [5.9840002059936523, 6.0107221603393555, 6.3285999298095703, 6.5361166000366211, 6.3811173439025879, 5.9840002059936523],
         "Altitude": [1500, 1500, 1600, 2700, 2200, 1500]
     })
+    ```
