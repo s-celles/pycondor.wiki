@@ -86,3 +86,5 @@ df_task = pd.DataFrame({
     "Altitude": [1500, 1500, 1600, 2700, 2200, 1500]
 })
 ```
+
+* Create KML using a XML writer with contextlib (like https://github.com/Turbo87/aerofiles/blob/master/aerofiles/xcsoar/writer.py#L107 )
