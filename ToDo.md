@@ -36,6 +36,9 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 * `paths_default` dictionary should change when `condor_path` is not `condor_path_default`
 
 # Done
+* Create Google Earth .kml files using a XML writer with contextlib (like https://github.com/Turbo87/aerofiles/blob/master/aerofiles/xcsoar/writer.py#L107 )
+or http://www.yattag.org/ https://github.com/leforestier/yattag
+
 * Google Map: create `flightPlanCoordinates` from JSONified task dataframe `jsonTask`
 
 * output to Google Maps (using Google Maps API)
@@ -57,6 +60,8 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 # Condor technical playground
 * Display a flight track file .ftr inside Google Earth
   * need to know / reverse eng file format
+  * animate using https://developers.google.com/kml/documentation/time
+
 * Display NMEA message
   * see usage of VSPE (Virtual Serial Ports Emulator) https://www.youtube.com/watch?v=YfGrp_Eq78o
 
@@ -72,6 +77,3 @@ df_task = pd.DataFrame({
     "Altitude": [1500, 1500, 1600, 2700, 2200, 1500]
 })
 ```
-
-* Create KML using a XML writer with contextlib (like https://github.com/Turbo87/aerofiles/blob/master/aerofiles/xcsoar/writer.py#L107 )
-or http://www.yattag.org/ https://github.com/leforestier/yattag
