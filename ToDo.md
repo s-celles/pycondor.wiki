@@ -72,3 +72,14 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
   * need to know / reverse eng file format
 * Display NMEA message
   * see usage of VSPE (Virtual Serial Ports Emulator) https://www.youtube.com/watch?v=YfGrp_Eq78o
+
+* A task sample as Pandas DataFrame
+
+    import pandas as pd
+    df_task = pd.DataFrame({
+        "Airport": [1, 0, 0, 0, 0, 1],
+        "Name": ["Saint Auban", "Go", "Coupe S", "3 Eveches", "DORMILLOUSE FORT", "Saint Auban"],
+        "Lat": [44.054901123046875, 44.015087127685547, 44.053600311279297, 44.288883209228516, 44.414447784423828, 44.054901123046875],
+        "Lon": [5.9840002059936523, 6.0107221603393555, 6.3285999298095703, 6.5361166000366211, 6.3811173439025879, 5.9840002059936523],
+        "Altitude": [1500, 1500, 1600, 2700, 2200, 1500]
+    })
