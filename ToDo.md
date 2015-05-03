@@ -77,3 +77,5 @@ df_task = pd.DataFrame({
     "Altitude": [1500, 1500, 1600, 2700, 2200, 1500]
 })
 ```
+
+* Google Earth KML -> KMZ
