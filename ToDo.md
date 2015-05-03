@@ -35,6 +35,9 @@ compare with (Lat, Lon) of `NaviCon.XYToLat(PosX, PosY)`, `NaviCon.XYToLon(PosX,
 
 * `paths_default` dictionary should change when `condor_path` is not `condor_path_default`
 
+* Create elevation chart
+  * see https://developers.google.com/maps/documentation/elevation/#CreatingElevationCharts
+
 # Done
 * Create Google Earth .kml files using a XML writer with contextlib (like https://github.com/Turbo87/aerofiles/blob/master/aerofiles/xcsoar/writer.py#L107 )
 or http://www.yattag.org/ https://github.com/leforestier/yattag
