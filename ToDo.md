@@ -86,4 +86,5 @@ df_task = pd.DataFrame({
 * http://www.condorsim.fr/wiki/doku.php/utilitaires:utilitaires
 
 * Create automatically some FAI triangles given some constraints (use a Constraint Solving Problem resolver such as python-constraint ?)
-  * see FAI/IGC triangle rules
+  * see OLC FAI/IGC triangle rules
+  * see scoring
