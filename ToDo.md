@@ -88,3 +88,7 @@ df_task = pd.DataFrame({
 * Create automatically some FAI triangles given some constraints (use a Constraint Solving Problem resolver such as python-constraint ?)
   * see OLC FAI/IGC triangle rules
   * see scoring
+
+* IGC Python package
+  * http://carrier.csi.cam.ac.uk/forsterlewis/soaring/igc_file_format/igc_format_2008.html
+  * https://github.com/twpayne/igc2kmz
