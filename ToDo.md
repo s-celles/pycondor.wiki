@@ -93,3 +93,5 @@ df_task = pd.DataFrame({
   * http://carrier.csi.cam.ac.uk/forsterlewis/soaring/igc_file_format/igc_format_2008.html
   * https://github.com/twpayne/igc2kmz
   * https://github.com/rochaporto/soaring/blob/master/python/igc.py
+
+* Open Web Globe http://www.openwebglobe.org/
