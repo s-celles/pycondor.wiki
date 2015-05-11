@@ -95,3 +95,5 @@ df_task = pd.DataFrame({
   * https://github.com/rochaporto/soaring/blob/master/python/igc.py
 
 * Open Web Globe http://www.openwebglobe.org/
+
+* Doarama http://www.doarama.com/
