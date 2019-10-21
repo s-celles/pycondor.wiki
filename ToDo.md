@@ -96,4 +96,4 @@ df_task = pd.DataFrame({
 
 * Open Web Globe http://www.openwebglobe.org/
 
-* Doarama http://www.doarama.com/
+* Ayvri https://ayvri.com/ <- Doarama http://www.doarama.com/
